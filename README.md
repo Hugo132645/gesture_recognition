@@ -31,7 +31,7 @@ servo motors, and control electronics.
 The team testing the robotic arm and exploring its movements
 during informal trials.
 
-https://github.com/Hugo132645/gesture_recognition/issues/1#issue-6206732562
+https://github.com/user-attachments/assets/fe9602d2-1569-4d1a-9b81-97c15bd683a8
 
 ## How it works
 
