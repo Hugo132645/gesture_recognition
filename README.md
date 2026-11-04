@@ -11,6 +11,28 @@ Real-time hand tracking and servo control for a robotic hand, using a webcam, Me
 
 This README describes the latest integrated implementation on `main`. This is a research prototype; accuracy, latency, and hardware reliability have not been established through a comparative benchmark.
 
+## Demonstrations
+
+### Presentation at Accenture
+
+Presenting the intelligent robotic arm project at Accenture.
+
+<img src="docs/media/accenture-presentation.jpeg" alt="Presentation of the intelligent robotic arm project at Accenture" width="750">
+
+### Robotic arm prototype
+
+The robotic arm prototype, showing its mechanical structure,
+servo motors, and control electronics.
+
+<img src="docs/media/robotic-arm.jpeg" alt="Robotic arm prototype with its servo motors and control electronics" width="400">
+
+### Team trials
+
+The team testing the robotic arm and exploring its movements
+during informal trials.
+
+PASTE_YOUR_VIDEO_ATTACHMENT_URL_HERE
+
 ## How it works
 
 1. OpenCV captures frames from a webcam.
